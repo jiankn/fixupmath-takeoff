@@ -1,0 +1,11 @@
+name,length_ft,width_ft,depth_in,extra_pct,coverage
+patio,10,10,4,10,0.6
+pad,6,9,6,5,0.45
+path,36,3,3,0,0.5
+bed,20,4,1,10,2
+lawn,20,10,0.5,10,0.75
+bedding,12,12,1,5,0.5
+border,24,2,3,5,0.5
+hall,15,4,0,0,0
+bedroom,14,11,0,10,21
+study,10,10,0,10,9

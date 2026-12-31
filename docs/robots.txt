@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiankn.github.io/fixupmath-takeoff/sitemap.xml
