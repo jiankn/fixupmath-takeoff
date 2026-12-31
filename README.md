@@ -16,3 +16,12 @@ order, err := takeoff.Estimate(6,9,6,5,0.45) // 63 packages
 ~~~
 
 Run `go test ./...` and `go vet ./...`. MIT licensed. [Source](https://github.com/jiankn/fixupmath-takeoff) and [issues](https://github.com/jiankn/fixupmath-takeoff/issues).
+
+## Interactive worksheets
+
+These worksheets explore purchasing decisions beyond a single CSV row. The browser forms calculate locally. Open the HTML files under examples to run offline.
+
+- [Share cartons across rooms](https://fixupmath-cartons.pages.dev/) compares pooled leftovers with individually rounded orders. Try two 100 ft² rooms at 10% extra and 21 ft² per carton.
+- [Gravel loads](https://fixupmath-gravel-api.jiankn.workers.dev/) converts volume into weight and trips. The [JSON example](https://fixupmath-gravel-api.jiankn.workers.dev/estimate?v=36,3,3,100,2000) accepts length and width in feet, depth in inches, density in lb/ft³ and load limit in lb. Run the module locally with Wrangler in examples/gravel.
+- [Carpet roll comparison](https://fixupmath-carpet-rolls.vercel.app/) prices both cutting directions including trim. Verify the seam layout with your installer.
+- [A bedding sand example](https://fixupmath-field-notes.blogspot.com/2026/12/why-12-by-12-patio-needs-24-or-26-bags.html) explains why an order changes from 24 to 26 bags.
